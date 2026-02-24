@@ -1,1 +1,1 @@
-# The-tech-academy-projects
+# Tech-Academy
